@@ -1,0 +1,13 @@
+{
+  "name": "yfk-top-up",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YFK TOP UP Node.js server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
